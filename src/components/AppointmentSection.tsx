@@ -103,17 +103,17 @@ const AppointmentSection = () => {
     {
       icon: Clock,
       label: "Working Hours",
-      value: "Open – Closes at 2:00 PM"
+      value: "Open – Closes at 9:00 PM"
     },
     {
       icon: Shield,
-      label: "Doctor Profile",
-      value: "Dr. Deepti Monga"
+      label: "Business Info",
+      value: "Women-Owned Clinic"
     },
     {
       icon: Phone,
       label: "Contact Us",
-      value: "093116 41784"
+      value: "087552 07815"
     }
   ];
 
@@ -121,8 +121,8 @@ const AppointmentSection = () => {
     <section id="appointment" className="py-24 bg-background px-6">
       <div className="max-w-6xl mx-auto">
         <ContactCard
-          title="Meddent Dental & Child Clinic"
-          description="Chowk, Bhim Nagar, Sector 6, Gurugram, Haryana – 122001 (F2CF+29 Gurugram). Reach out to Dr. Deepti Monga for expert care."
+          title="Book Your Appointment"
+          description="344/44, Near Dr. Jai Bhagwan Hospital, Sector 12A, Jacobpura, Sector 12, Gurugram (F27G+VX). Experience modern tech with personalized care."
           contactInfo={contactDetails}
         >
           <form onSubmit={handleSubmit} className="w-full space-y-4">
@@ -149,11 +149,11 @@ const AppointmentSection = () => {
               className="w-full bg-background border rounded-xl px-5 py-3.5 outline-none focus:ring-2 focus:ring-primary/50 transition-all shadow-sm appearance-none"
             >
               <option value="">Select Service</option>
-              <option value="rct">Root Canal Treatment (RCT)</option>
-              <option value="capping">Dental Capping</option>
-              <option value="consultation">General Consultation</option>
-              <option value="painless">Painless Procedures</option>
-              <option value="child">Child Dental Care</option>
+              <option value="implants">Dental Implants</option>
+              <option value="rehab">Full Mouth Rehabilitation</option>
+              <option value="rct">Painless RCT</option>
+              <option value="prosthetics">Crowns & Bridges</option>
+              <option value="ortho">Braces & Aligners</option>
             </select>
             <div className="grid grid-cols-2 gap-4">
               <input

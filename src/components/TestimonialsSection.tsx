@@ -6,22 +6,22 @@ import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from
 
 const testimonials = [
   {
-    quote: "Dr. Deepti is very soft spoken and friendly. I had a completely painless treatment experience at Meddent.",
-    author: "Patient Review",
-    role: "Gurugram Resident",
-    company: "Meddent Clinic",
-  },
-  {
-    quote: "Excellent service quality and highly recommended by patients for any dental procedure. Truly trusted care.",
+    quote: "Very satisfied with clinical work and staff behaviour. Polite doctor and good quality treatment with reasonable rates.",
     author: "Satisfied Patient",
-    role: "Regular Client",
-    company: "Meddent Clinic",
+    role: "Local Google Reviewer",
+    company: "Jain Dental",
   },
   {
-    quote: "Long-term patient satisfaction (5+ years). Modern facilities and the best child dental care in Sector 6.",
-    author: "Family Patient",
-    role: "Long-term Client",
-    company: "Meddent Clinic",
+    quote: "Best ortho / braces treatment done. Pain free and stress free RCT and implant experience. Helped me overcome my anxiety.",
+    author: "Happy Patient",
+    role: "Treatment Client",
+    company: "Jain Dental",
+  },
+  {
+    quote: "Polite doctor and good quality treatment. Highly recommended for affordable and precision dental work.",
+    author: "Local Resident",
+    role: "Regular Client",
+    company: "Jain Dental",
   },
 ]
 

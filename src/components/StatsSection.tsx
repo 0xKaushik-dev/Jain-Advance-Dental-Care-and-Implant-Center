@@ -1,10 +1,10 @@
 import { useScrollAnimation, useCountUp } from "@/hooks/useScrollAnimation";
 
 const stats = [
-  { value: 4.5, suffix: "/5", label: "Clinic Rating" },
-  { value: 17, suffix: "+", label: "Google Reviews" },
-  { value: 1200, suffix: "+", label: "Happy Patients" },
-  { value: 5, suffix: "+", label: "Years Excellence" },
+  { value: 5.0, suffix: "/5", label: "Clinic Rating" },
+  { value: 177, suffix: "+", label: "Google Reviews" },
+  { value: 5000, suffix: "+", label: "Happy Patients" },
+  { value: 10, suffix: "+", label: "Years Excellence" },
 ];
 
 const StatItem = ({ value, suffix, label, isVisible }: { value: number; suffix: string; label: string; isVisible: boolean }) => {

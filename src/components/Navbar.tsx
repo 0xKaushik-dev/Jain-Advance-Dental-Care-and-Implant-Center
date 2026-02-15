@@ -39,9 +39,9 @@ const Navbar = () => {
     >
       <div className="flex items-center gap-2">
         <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
-          <span className="text-primary-foreground font-bold text-sm font-[Sora]">M</span>
+          <span className="text-primary-foreground font-bold text-sm font-[Sora]">J</span>
         </div>
-        <span className="font-semibold text-lg font-[Sora] text-foreground">Meddent</span>
+        <span className="font-semibold text-lg font-[Sora] text-foreground">Jain Dental</span>
       </div>
 
       {/* Desktop */}

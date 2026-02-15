@@ -20,10 +20,10 @@ const AboutSection = () => {
             We're Committed to Your Dental Health
           </h2>
           <p className="text-muted-foreground text-lg mb-4">
-            At Meddent Dental and Child Clinic, led by Dr. Deepti Monga, we believe that everyone deserves a beautiful, healthy smile. Our team provides comprehensive dental and specialized child care in a comfortable environment.
+            Jain Advance Dental Care and Implant Center, led by Dr. Abhishek Jain, is a women-owned business dedicated to precision-focused oral health. Located near Sector 12, we provide a sterile and welcoming environment.
           </p>
           <p className="text-muted-foreground mb-8">
-            From routine check-ups to advanced pediatric dentistry and cosmetic procedures, we offer a full range of services tailored to meet your family's unique needs in Gurugram.
+            Our clinic emphasizes hygiene, personalized care, and modern technology. From advanced implants to full mouth rehabilitation, we ensure stress-free treatment for patients of all ages.
           </p>
           <button className="inline-flex items-center gap-2 text-foreground font-medium group">
             About Dr. Deepti Monga

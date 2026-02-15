@@ -14,23 +14,28 @@ const HeroSection = () => {
         <div className="max-w-2xl">
           <div className="animate-slide-up">
             <span className="inline-block bg-primary/15 text-foreground px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-              Welcome to Meddent Dental and Child Clinic
+              Welcome to Jain Advance Dental Care
             </span>
           </div>
 
           <h1 className="animate-slide-up-delay-1 text-4xl md:text-6xl font-bold leading-[1.1] font-[Sora] text-foreground mb-4">
-            Meddent Dental & <br />
-            <span className="text-primary">Child Clinic</span>
+            Jain Advance Dental & <br />
+            <span className="text-primary">Implant Center</span>
           </h1>
           <h2 className="animate-slide-up-delay-1 text-xl md:text-2xl font-semibold text-foreground/80 mb-6 font-sans">
-            मेडेंट डेंटल एंड चाइल्ड क्लिनिक
+            जैन एडवांस डेंटल केयर एंड इंप्लांट सेंटर
           </h2>
-          <p className="animate-slide-up-delay-2 text-xl font-medium text-foreground mb-2">
-            Dr. Deepti Monga
-          </p>
+          <div className="animate-slide-up-delay-2 mb-6">
+            <p className="text-xl font-medium text-foreground">
+              Dr. Abhishek Jain
+            </p>
+            <p className="text-primary font-medium text-sm mt-1 uppercase tracking-wider">
+              Best Dental Clinic in Gurgaon | Advanced Implants
+            </p>
+          </div>
 
           <p className="animate-slide-up-delay-2 text-muted-foreground text-lg md:text-xl max-w-lg mb-8">
-            We provide the best dental care services to keep your smile bright and healthy. Experience world-class treatment.
+            Advanced Implants & Complete Oral Care. Providing precision-focused dental treatments for a healthy, confident smile.
           </p>
 
           <div className="animate-slide-up-delay-3 flex flex-wrap gap-4 mb-12">
