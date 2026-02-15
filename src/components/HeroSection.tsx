@@ -19,8 +19,8 @@ const HeroSection = () => {
           </div>
 
           <h1 className="animate-slide-up-delay-1 text-4xl md:text-6xl font-bold leading-[1.1] font-[Sora] text-foreground mb-4">
-            Jain Advance Dental & <br />
-            <span className="text-primary">Implant Center</span>
+            Jain Advance <br />
+            <span className="text-primary">Dental & Implant Center</span>
           </h1>
           <h2 className="animate-slide-up-delay-1 text-xl md:text-2xl font-semibold text-foreground/80 mb-6 font-sans">
             जैन एडवांस डेंटल केयर एंड इंप्लांट सेंटर
